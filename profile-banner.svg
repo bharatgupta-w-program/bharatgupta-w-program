@@ -1,5 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="236" viewBox="0 0 1000 236" role="img" aria-labelledby="title">
   <title id="title">Bharat Gupta | Backend development and data tools</title>
+  <style>
+    .trace { stroke-dasharray: 8 112; stroke-linecap: round; }
+    @media (prefers-reduced-motion: no-preference) {
+      .trace { animation: travel 6s linear infinite; }
+      .middle { animation-delay: -2s; }
+      .lower { animation-delay: -4s; }
+      @keyframes travel {
+        from { stroke-dashoffset: 12; }
+        to { stroke-dashoffset: -108; }
+      }
+    }
+  </style>
   <defs>
     <linearGradient id="lines" x1="0" x2="1" y1="0" y2="0">
       <stop stop-color="#18364a"/><stop offset=".48" stop-color="#4eada5"/><stop offset="1" stop-color="#a6ead1"/>
@@ -35,6 +47,11 @@
     <path d="M 553 142 C 635 104, 671 -24, 758 99.69999999999999 S 868 130.4, 1015 -55" />
     <path d="M 553 138 C 635 98, 671 -26, 758 101.4 S 868 125.80000000000001, 1015 -60" />
     <path d="M 553 134 C 635 92, 671 -28, 758 103.1 S 868 121.2, 1015 -65" />
+  </g>
+  <g fill="none" stroke-width="3">
+    <path class="trace" stroke="#a6efdc" pathLength="100" d="M 553 150 C 635 116, 671 -20, 758 96.3 S 868 139.6, 1015 -45"/>
+    <path class="trace middle" stroke="#f6bd8b" pathLength="100" d="M 553 186 C 635 170, 671 -2, 758 81 S 868 181, 1015 0"/>
+    <path class="trace lower" stroke="#d4f8ee" pathLength="100" d="M 553 214 C 635 212, 671 12, 758 69.1 S 868 213.2, 1015 35"/>
   </g>
   <path d="M48 56h33" stroke="#efae75" stroke-width="4"/>
   <text x="45" y="136" fill="#f9f2df" font-family="Georgia, 'Times New Roman', serif" font-size="73">Bharat Gupta</text>
