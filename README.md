@@ -1,4 +1,3 @@
-<img width="252" height="150" alt="animated_ai_chip_circuit" src="https://github.com/user-attachments/assets/52fb52a8-00cf-414e-b8ba-43d8747d197b" />
 ![Bharat Gupta | Backend development and data tools](./profile-banner.svg)
 
 Hi, I'm Bharat. I build backend APIs and tools for exploring Indian datasets. I like giving people a way to check the results for themselves. In my college rankings chatbot, you can inspect the SQL behind a chart. In my Hindi OCR tool, you can trace an uncertain reading back to the original document.
