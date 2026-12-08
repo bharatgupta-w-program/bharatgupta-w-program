@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="236" viewBox="0 0 1000 236" role="img" aria-labelledby="title">
+  <title id="title">Bharat Gupta | Backend development and data tools</title>
+  <defs>
+    <linearGradient id="lines" x1="0" x2="1" y1="0" y2="0">
+      <stop stop-color="#18364a"/><stop offset=".48" stop-color="#4eada5"/><stop offset="1" stop-color="#a6ead1"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#56788b" opacity=".35"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="236" fill="#102638"/>
+  <rect x="545" width="455" height="236" fill="url(#dots)"/>
+  <g fill="none" stroke="url(#lines)" stroke-width="1.6">
+    <path d="M 553 226 C 635 230, 671 18, 758 64 S 868 227, 1015 50" />
+    <path d="M 553 222 C 635 224, 671 16, 758 65.7 S 868 222.4, 1015 45" />
+    <path d="M 553 218 C 635 218, 671 14, 758 67.4 S 868 217.8, 1015 40" />
+    <path d="M 553 214 C 635 212, 671 12, 758 69.1 S 868 213.2, 1015 35" />
+    <path d="M 553 210 C 635 206, 671 10, 758 70.8 S 868 208.6, 1015 30" />
+    <path d="M 553 206 C 635 200, 671 8, 758 72.5 S 868 204, 1015 25" />
+    <path d="M 553 202 C 635 194, 671 6, 758 74.2 S 868 199.4, 1015 20" />
+    <path d="M 553 198 C 635 188, 671 4, 758 75.9 S 868 194.8, 1015 15" />
+    <path d="M 553 194 C 635 182, 671 2, 758 77.6 S 868 190.2, 1015 10" />
+    <path d="M 553 190 C 635 176, 671 0, 758 79.3 S 868 185.6, 1015 5" />
+    <path d="M 553 186 C 635 170, 671 -2, 758 81 S 868 181, 1015 0" />
+    <path d="M 553 182 C 635 164, 671 -4, 758 82.7 S 868 176.4, 1015 -5" />
+    <path d="M 553 178 C 635 158, 671 -6, 758 84.4 S 868 171.8, 1015 -10" />
+    <path d="M 553 174 C 635 152, 671 -8, 758 86.1 S 868 167.2, 1015 -15" />
+    <path d="M 553 170 C 635 146, 671 -10, 758 87.8 S 868 162.60000000000002, 1015 -20" />
+    <path d="M 553 166 C 635 140, 671 -12, 758 89.5 S 868 158, 1015 -25" />
+    <path d="M 553 162 C 635 134, 671 -14, 758 91.2 S 868 153.4, 1015 -30" />
+    <path d="M 553 158 C 635 128, 671 -16, 758 92.9 S 868 148.8, 1015 -35" />
+    <path d="M 553 154 C 635 122, 671 -18, 758 94.6 S 868 144.2, 1015 -40" />
+    <path d="M 553 150 C 635 116, 671 -20, 758 96.3 S 868 139.60000000000002, 1015 -45" />
+    <path d="M 553 146 C 635 110, 671 -22, 758 98 S 868 135, 1015 -50" />
+    <path d="M 553 142 C 635 104, 671 -24, 758 99.69999999999999 S 868 130.4, 1015 -55" />
+    <path d="M 553 138 C 635 98, 671 -26, 758 101.4 S 868 125.80000000000001, 1015 -60" />
+    <path d="M 553 134 C 635 92, 671 -28, 758 103.1 S 868 121.2, 1015 -65" />
+  </g>
+  <path d="M48 56h33" stroke="#efae75" stroke-width="4"/>
+  <text x="45" y="136" fill="#f9f2df" font-family="Georgia, 'Times New Roman', serif" font-size="73">Bharat Gupta</text>
+  <text x="49" y="181" fill="#b9dbd6" font-family="Verdana, sans-serif" font-size="23">Backend development &amp; data tools</text>
+</svg>
